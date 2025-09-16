@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXOTIC</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Connect with JavaScript file -->
+    <script src="your-script.js" defer></script>
+    <script>
+        function addToCart(productName, price) {
+            // Implementasi logika untuk menambahkan produk ke keranjang
+            // Misalnya, simpan data di variabel atau localStorage
+            // Tampilkan pesan sukses atau perbarui jumlah item di keranjang
+        }
+    </script>
+</head>
+<body>
+    <nav>
+        <div class="wrapper">
+            <div class="logo"><a href=''>EXOTIC.</a></div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#merchandise">Merchandise</a></li>
+                    <li><a href="#fanmeeting">Tiket Fanmeeting</a></li>
+                    <li><a href="#konser">Tiket Konser</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#Keranjang"><img src="keranjang.jpg" alt="Chekout"></a></li>
+                    <li><a href="" class="tbl-biru">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="wrapper">
+        <!-- untuk home -->
+        <section id="home">
+            <img src="Logo-removebg-preview.png"/>
+            <div class="kolom">
+                <p class="deskripsi">Selamat datang di EXOTIC.</p>
+                <h2>Temukan Koleksi Terbaik EXO</h2>
+                <p>Produk-produk berkualitas tinggi dari EXOTIC. yang akan menemani EXO-L menjadi fangirling sejati</p>
+                <p><a href="" class="tbl-pink">Jelajahi Produk Kami</a></p>
+            </div>
+        </section>
+
+<!-- untuk merchandise -->
+<section id="merchandise">
+    <div class="kolom">
+        <img class="gambar-kecil" src="foto1-removebg-preview.png" alt="Gambar Kecil">
+        <h2>Merchandise EXO</h2>
+        <p class="deskripsi">Jadilah bagian dari EXO dengan koleksi merchandise resmi dari EXOTIC</p>
+
+        <div class="categories">
+            <div class="category">
+                <img src="lightstick exo putih.jpg" alt="Lightstick Image putih"/>
+                <p>Lightstick - Rp875.000</p>
+            </div>
+            <div class="category">
+                <img src="album1.jpg" alt="Album Image1"/>
+                <p>Album - Rp200.000-Rp500.000</p>
+            </div>
+            <div class="category">
+                <img src="photocard1.jpg" alt="Photocard Image1"/>
+                <p>Photocard - Rp20.000-Rp50.000</p>
+            </div>
+        </div>
+        <p><a href="" class="tbl-biru" onclick="openCart()">Beli Merchandise</a></p>
+    </div>
+</section>
+
+<!-- untuk tiket fanmeeting -->
+<section id="fanmeeting">
+    <div class="kolom">
+        <img class="gambar-kecil" src="tampilan-removebg-preview.png" alt="Gambar Kecil">
+        <h2>Tiket Fanmeeting</h2>
+        <p class="deskripsi">Saksikan Idolamu Secara Langsung</p>
+        <img src="tiket fanmeeting1.jpg" alt="Tiket Fanmeeting"/>
+        <div class="categories">
+            <div class="category">
+                <p>Jolly - Rp1.700.000</p>
+            </div>
+            <div class="category">
+                <p>Charming - Rp1.500.000</p>
+            </div>
+            <div class="category">
+                <p>Happy - Rp1.300.0000</p>
+            </div>
+        </div>
+        <p><a href="" class="tbl-biru" onclick="openCart()">Beli Tiket Fanmeeting</a></p>
+    </div>
+</section>
+
+<!-- untuk tiket konser -->
+<section id="konser">
+    <div class="kolom">
+        <img class="gambar-kecil" src="foto-removebg-preview.png" alt="Gambar Kecil">
+        <h2>Tiket Konser</h2>
+        <p class="deskripsi">Suasana Konser yang Tak Terlupakan</p>
+        <img src="Tiket Konser.jpg" alt="Tiket Konser"/>
+        <div class="categories">
+            <div class="category">
+                <p>Festival E-X-O Rp3.000.000</p>
+            </div>
+            <div class="category">
+                <p>Festival L dan A Rp2.500.000</p>
+            </div>
+            <div class="category">
+                <p>Festival P dan N Rp1.650.000</p>
+            </div>
+            <div class="category">
+                <p>Tribune E (Seated) Rp1.850.000</p>
+            </div>
+            <div class="category">
+                <p>Tribune T (Seated) Rp1.050.000</p>
+            </div>
+        </div>
+        <p><a href="" class="tbl-biru" onclick="openCart()">Beli Tiket Konser</a></p>
+</section>
+
+<!-- untuk services -->
+<section id="services">
+    <div class="kolom">
+        <h2>Services</h2>
+        <p class="deskripsi">Hias Lightstickmu dengan Kreativitas</p>     
+        <div class="categories">
+            <div class="category">
+                <img src="lightstick 1.jpg" alt="Simple Image"/>
+                <p>Simple - Rp50.000</p>
+            </div>
+            <div class="category">
+                <img src="lightstick 2.jpg" alt="Premium Image"/>
+                <p>Premium - Rp80.000</p>
+            </div>
+            <div class="category">
+                <img src="lightstick 3.jpg" alt="Exclusive Image"/>
+                <p>Exclusive - Rp100.000</p>
+            </div>
+        </div>
+        <p><a href="" class="tbl-biru" onclick="openCart()">Custom Lightstick</a></p>
+</section>
+
+
+    <div id="contact">
+        <div class="wrapper">
+            <div class="footer">
+                <div class="footer-section">
+                    <h3>EXOTIC.</h3>
+                    <p>Temukan kebahagiaan dalam setiap pembelianmu.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Tentang Kami</h3>
+                    <p>EXOTIC. menyediakan produk-produk berkualitas tinggi untuk memenuhi kebutuhan EXO-L.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p>Jl. Trs Pasir Koja No. 1485, Kota Bandung, 40231</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Sosial Media</h3>
+                    <p><b>Instagram: </b>@exotic_official</p>
+                    <p><b>Twitter: </b>@exotic_tweets</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="copyright">
+        <div class="wrapper">
+            &copy; 2024. <b>EXOTIC.</b> All Rights Reserved.
+            <p>We Are One EXO Saranghaja</p>
+        </div>
+    </div>
+    
+</body>
+</html>
